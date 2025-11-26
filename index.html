@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Cantik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro">
+    <h1>Happy Birthday Yanto</h1>
+    <button id="startBtn">Klik ini dong!</button>
+  </div>
+
+  <div class="content hidden">
+    <section class="message">
+      <p id="typingText"></p>
+    </section>
+
+    <section class="photos">
+      <img src="resources/images/1.webp" class="fade">
+      <img src="resources/images/2.webp" class="fade">
+      <img src="resources/images/3.jpg" class="fade">
+      <img src="resources/images/4.jpg" class="fade">
+      <img src="resources/images/5.jpg" class="fade">
+    </section>
+
+    <section class="gift">
+      <button id="giftBtn">🎁 Buka Kado</button>
+
+      <div id="giftPopup" class="popup hidden">
+        <div class="popup-content">
+          <span class="closePopup">x</span>
+          <h2>Cuy, gua ada hadiah buat Lu nih!</h2>
+          <button id="goGift" class="heartbeat">Apaan Tuh?!</button>
+        </div>
+      </div>
+
+      <div id="surprise" class="hidden">
+        <h2>awokwok</h2>
+      </div>
+    </section>
+
+    <canvas id="blueBalloonCanvas"></canvas>
+    <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+  </div>
+
+  <audio id="bgMusic" src="resources/music/musik ultah.mp3" loop></audio>
+  <script src="script.js"></script>
+
+  <div id="giftPopup" class="popup hidden">
+    <h2>Aku ada hadiah buat kamu nih!</h2>
+    <button id="goGift">Mau dong!</button>
+  </div>
+
+</body>
+</html>
